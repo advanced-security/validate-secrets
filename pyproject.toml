@@ -19,7 +19,7 @@ dependencies = [
     "python-dotenv>=1.2.4",
     "click>=8.5.1",
     "rich>=15.0.0",
-    "urllib3>=2.8.0",
+    "urllib3>=2.8.1",
 ]
 
 [project.urls]
